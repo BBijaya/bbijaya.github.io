@@ -1,14 +1,24 @@
 'use client'
 
-import { useState, useMemo } from 'react'
+import { useState, useMemo, useEffect } from 'react'
 import { motion } from 'framer-motion'
 import Link from 'next/link'
+import { useSearchParams } from 'next/navigation'
 import Fuse from 'fuse.js'
 import './BlogList.css'
 
 const BlogList = ({ posts, currentPage, totalPages }) => {
   const [searchQuery, setSearchQuery] = useState('')
   const [selectedTag, setSelectedTag] = useState(null)
+  const searchParams = useSearchParams()
+
+  // Apply ?tag= from the URL (e.g. tag links on post pages)
+  useEffect(() => {
+    const tag = searchParams.get('tag')
+    if (tag) {
+      setSelectedTag(tag)
+    }
+  }, [searchParams])
 
   // Extract all unique tags
   const allTags = useMemo(() => {
@@ -171,16 +181,14 @@ const BlogList = ({ posts, currentPage, totalPages }) => {
               {post.tags && post.tags.length > 0 && (
                 <div className="blog-tags">
                   {post.tags.map(tag => (
-                    <span
+                    <button
                       key={tag}
+                      type="button"
                       className="blog-tag"
-                      onClick={(e) => {
-                        e.preventDefault()
-                        setSelectedTag(tag)
-                      }}
+                      onClick={() => setSelectedTag(tag)}
                     >
                       {tag}
-                    </span>
+                    </button>
                   ))}
                 </div>
               )}

@@ -1,6 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion';
+import { certifications } from '../lib/siteConfig';
 import './Resume.css';
 
 const Resume = () => {
@@ -197,26 +198,12 @@ const Resume = () => {
           <motion.section variants={fadeIn} className="resume-section">
             <h2>Certifications</h2>
             <div className="certifications-list">
-              <div className="cert-item">
-                <h4>CISSP – Certified Information Systems Security Professional</h4>
-                <p>(ISC)²</p>
-              </div>
-              <div className="cert-item">
-                <h4>AWS Certified Security - Specialty</h4>
-                <p>Amazon Web Services</p>
-              </div>
-              <div className="cert-item">
-                <h4>AWS Certified Solutions Architect - Associate</h4>
-                <p>Amazon Web Services</p>
-              </div>
-              <div className="cert-item">
-                <h4>Google Cloud Associate Cloud Engineer</h4>
-                <p>Google Cloud</p>
-              </div>
-              <div className="cert-item">
-                <h4>Certified SOC Analyst (CSA)</h4>
-                <p>EC-Council</p>
-              </div>
+              {certifications.map((cert) => (
+                <div key={cert.name} className="cert-item">
+                  <h4>{cert.name}</h4>
+                  <p>{cert.issuer}</p>
+                </div>
+              ))}
             </div>
           </motion.section>
 

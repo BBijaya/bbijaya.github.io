@@ -3,6 +3,7 @@
 import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
 import Link from 'next/link';
+import { certifications, careerJourney } from '../lib/siteConfig';
 import './About.css';
 
 const About = () => {
@@ -25,45 +26,6 @@ const About = () => {
     'Infrastructure as Code (Terraform)',
     'CI/CD (GitHub Actions, Azure DevOps)',
     'Patch Management & Troubleshooting',
-  ];
-
-  const certifications = [
-    'CISSP – Certified Information Systems Security Professional',
-    'AWS Certified Security - Specialty',
-    'Google Cloud Associate Cloud Engineer',
-  ];
-
-  const careerJourney = [
-    {
-      role: 'Site Reliability Engineer',
-      company: 'Alcidion',
-      period: 'July 2024 - Present',
-      current: true,
-    },
-    {
-      role: 'InfoSec Lead',
-      company: 'Genese',
-      period: 'September 2023 - July 2024',
-      current: false,
-    },
-    {
-      role: 'InfoSec Engineer',
-      company: 'Fusemachines',
-      period: 'March 2022 - August 2023',
-      current: false,
-    },
-    {
-      role: 'System Administrator',
-      company: 'Fusemachines',
-      period: 'November 2019 - April 2022',
-      current: false,
-    },
-    {
-      role: 'System Administrator',
-      company: 'DryIce',
-      period: 'November 2018 - October 2019',
-      current: false,
-    },
   ];
 
   return (
@@ -128,9 +90,9 @@ const About = () => {
           <h3>Certifications</h3>
           <div className="cert-list">
             {certifications.map((cert) => (
-              <div key={cert} className="cert-item">
+              <div key={cert.name} className="cert-item">
                 <div className="cert-indicator"></div>
-                <span>{cert}</span>
+                <span>{cert.name}</span>
               </div>
             ))}
           </div>

@@ -58,6 +58,7 @@ const Navigation = () => {
     { path: '/about', label: 'About' },
     { path: '/portfolio', label: 'Work' },
     { path: '/blog', label: 'Blog' },
+    { path: '/resume', label: 'Resume' },
     { path: '/contact', label: 'Contact' },
   ];
 

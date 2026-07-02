@@ -7,6 +7,7 @@ import remarkGfm from 'remark-gfm'
 import CodeBlock from '../../../components/CodeBlock'
 import ReadingProgress from '../../../components/ReadingProgress'
 import JsonLd from '../../../components/JsonLd'
+import { siteConfig } from '../../../lib/siteConfig'
 import './blogPost.css'
 import 'highlight.js/styles/atom-one-dark.css'
 
@@ -180,7 +181,7 @@ export default async function BlogPostPage({ params }) {
                 <p className="share-label">Share this post:</p>
                 <div className="share-buttons">
                   <a
-                    href={`https://twitter.com/intent/tweet?text=${encodeURIComponent(post.title)}&url=${encodeURIComponent(`https://bijayabudhathoki.com/blog/${post.slug}`)}&via=monobijaya`}
+                    href={`https://twitter.com/intent/tweet?text=${encodeURIComponent(post.title)}&url=${encodeURIComponent(`${siteConfig.url}/blog/${post.slug}`)}&via=${siteConfig.twitterHandle}`}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="share-btn twitter"
@@ -188,7 +189,7 @@ export default async function BlogPostPage({ params }) {
                     Twitter
                   </a>
                   <a
-                    href={`https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(`https://bijayabudhathoki.com/blog/${post.slug}`)}`}
+                    href={`https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(`${siteConfig.url}/blog/${post.slug}`)}`}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="share-btn linkedin"
