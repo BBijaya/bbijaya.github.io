@@ -15,10 +15,6 @@
   --border-color: rgba(255, 255, 255, 0.08);
   --border-hover: rgba(99, 102, 241, 0.3);
 
-  /* Social Media Colors */
-  --social-twitter: #1DA1F2;
-  --social-linkedin: #0A66C2;
-
   /* Overlays */
   --overlay-dark: rgba(10, 10, 15, 0.8);
   --overlay-black: rgba(0, 0, 0, 0.2);
@@ -150,6 +146,18 @@ a {
 
 a:hover {
   color: var(--accent-secondary);
+}
+
+/* Page Section Headers */
+.section-header h1,
+.section-header h2 {
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  background: linear-gradient(135deg, var(--text-primary) 0%, var(--accent-primary) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
 }
 
 /* Card Effect */
