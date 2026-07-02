@@ -273,9 +273,9 @@
 }
 
 .share-btn.twitter:hover {
-  background: var(--social-twitter);
-  border-color: var(--social-twitter);
-  color: white;
+  background: rgba(99, 102, 241, 0.1);
+  border-color: var(--accent-primary);
+  color: var(--accent-primary);
 }
 
 .share-btn.linkedin {
@@ -284,9 +284,9 @@
 }
 
 .share-btn.linkedin:hover {
-  background: var(--social-linkedin);
-  border-color: var(--social-linkedin);
-  color: white;
+  background: rgba(99, 102, 241, 0.1);
+  border-color: var(--accent-primary);
+  color: var(--accent-primary);
 }
 
 .post-disclaimer {
@@ -308,6 +308,7 @@
 .back-to-blog-btn {
   display: inline-flex;
   align-items: center;
+  margin-top: var(--space-lg);
   padding: 0.875rem 1.75rem;
   background: var(--bg-secondary);
   border: 1px solid var(--border-color);
