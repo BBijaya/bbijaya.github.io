@@ -60,7 +60,7 @@
   color: var(--text-muted);
   text-decoration: none;
   margin-bottom: var(--space-sm);
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-mono), monospace;
   transition: color var(--transition-fast);
 }
 
