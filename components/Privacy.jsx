@@ -33,7 +33,7 @@ const Privacy = () => {
         <motion.div variants={fadeIn} className="section-header">
           <div className="accent-line"></div>
           <h1>Privacy Policy</h1>
-          <p className="last-updated">Last updated: February 2026</p>
+          <p className="last-updated">Last updated: July 2026</p>
         </motion.div>
 
         <motion.div variants={fadeIn} className="privacy-content">
@@ -47,12 +47,11 @@ const Privacy = () => {
 
           <section className="privacy-section">
             <h2>Information Collection</h2>
-            <p>Currently, this website may collect the following information:</p>
+            <p>
+              This website does not have a contact form or account system, and does not
+              directly collect any personal information.
+            </p>
             <ul>
-              <li>
-                <strong>Contact Form Data:</strong> When you submit the contact form, your name,
-                email address, and message content may be collected.
-              </li>
               <li>
                 <strong>Analytics Data:</strong> If analytics tools are implemented in the future,
                 basic usage statistics (pages visited, time on site, etc.) may be collected. This
@@ -63,9 +62,8 @@ const Privacy = () => {
 
           <section className="privacy-section">
             <h2>How Information is Used</h2>
-            <p>Information collected is used solely for:</p>
+            <p>Any information collected is used solely for:</p>
             <ul>
-              <li>Responding to your inquiries via the contact form</li>
               <li>Understanding site usage patterns to improve content and user experience</li>
               <li>No personal information is sold, shared, or used for marketing purposes</li>
             </ul>
@@ -74,9 +72,9 @@ const Privacy = () => {
           <section className="privacy-section">
             <h2>Data Storage and Security</h2>
             <p>
-              Contact form submissions are processed securely. Any data collected is stored
-              with appropriate security measures and is only retained for as long as necessary
-              to fulfill the stated purposes.
+              This website does not store personal data. If you reach out through the
+              platforms linked on the contact page (LinkedIn, GitHub, email), that
+              communication is governed by those services&apos; own privacy policies.
             </p>
           </section>
 
