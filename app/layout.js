@@ -1,7 +1,22 @@
 // Root layout for the application
+import { Inter, JetBrains_Mono } from 'next/font/google'
 import './globals.css'
 import ClientLayout from '../components/ClientLayout'
 import JsonLd from '../components/JsonLd'
+
+const inter = Inter({
+  subsets: ['latin'],
+  weight: ['300', '400', '500', '600', '700'],
+  variable: '--font-inter',
+  display: 'swap',
+})
+
+const jetbrainsMono = JetBrains_Mono({
+  subsets: ['latin'],
+  weight: ['400', '500', '600'],
+  variable: '--font-mono',
+  display: 'swap',
+})
 
 const personSchema = {
   '@context': 'https://schema.org',
@@ -54,10 +69,8 @@ export const viewport = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
+    <html lang="en" className={`${inter.variable} ${jetbrainsMono.variable}`}>
       <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <JsonLd data={personSchema} />
         <link
           rel="alternate"

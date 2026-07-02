@@ -165,7 +165,7 @@
   padding: 0.125rem 0.5rem;
   font-size: 0.9em;
   color: var(--accent-secondary);
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-mono), monospace;
 }
 
 /* Code Blocks */
@@ -185,7 +185,7 @@
   color: var(--text-primary);
   font-size: 0.9rem;
   line-height: 1.6;
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-mono), monospace;
 }
 
 /* Syntax Highlighting - Override highlight.js defaults */
