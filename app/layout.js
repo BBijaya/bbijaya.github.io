@@ -3,6 +3,7 @@ import { Inter, JetBrains_Mono } from 'next/font/google'
 import './globals.css'
 import ClientLayout from '../components/ClientLayout'
 import JsonLd from '../components/JsonLd'
+import { siteConfig } from '../lib/siteConfig'
 
 const inter = Inter({
   subsets: ['latin'],
@@ -21,14 +22,10 @@ const jetbrainsMono = JetBrains_Mono({
 const personSchema = {
   '@context': 'https://schema.org',
   '@type': 'Person',
-  name: 'Bijaya Budhathoki',
-  jobTitle: 'Site Reliability Engineer & Security Engineer',
-  url: 'https://bijayabudhathoki.com',
-  sameAs: [
-    'https://github.com/BBijaya',
-    'https://linkedin.com/in/budhathokibijaya',
-    'https://x.com/monobijaya',
-  ],
+  name: siteConfig.name,
+  jobTitle: siteConfig.title,
+  url: siteConfig.url,
+  sameAs: Object.values(siteConfig.social),
 }
 
 export const metadata = {

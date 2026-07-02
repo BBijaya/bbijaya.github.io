@@ -2,6 +2,7 @@
 
 import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
+import { siteConfig } from '../lib/siteConfig';
 import './Contact.css';
 
 const Contact = () => {
@@ -16,9 +17,9 @@ const Contact = () => {
   };
 
   const socialLinks = [
-    { name: 'GitHub', url: 'https://github.com/BBijaya' },
-    { name: 'LinkedIn', url: 'https://linkedin.com/in/budhathokibijaya' },
-    { name: 'Twitter', url: 'https://x.com/monobijaya' },
+    { name: 'GitHub', url: siteConfig.social.github },
+    { name: 'LinkedIn', url: siteConfig.social.linkedin },
+    { name: 'Twitter', url: siteConfig.social.twitter },
   ];
 
   return (
@@ -62,7 +63,11 @@ const Contact = () => {
 
           <div className="contact-detail-item">
             <h3>Best way to reach me</h3>
-            <p>LinkedIn</p>
+            <p>
+              <a href={siteConfig.social.linkedin} target="_blank" rel="noopener noreferrer">
+                LinkedIn
+              </a>
+            </p>
           </div>
 
           <div className="contact-detail-item">

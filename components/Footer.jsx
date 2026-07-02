@@ -1,11 +1,12 @@
 import Link from 'next/link';
+import { siteConfig } from '../lib/siteConfig';
 import './Footer.css';
 
 const Footer = () => {
   const socialLinks = [
-    { name: 'GitHub', url: 'https://github.com/BBijaya', external: true },
-    { name: 'LinkedIn', url: 'https://linkedin.com/in/budhathokibijaya', external: true },
-    { name: 'Twitter', url: 'https://x.com/monobijaya', external: true },
+    { name: 'GitHub', url: siteConfig.social.github, external: true },
+    { name: 'LinkedIn', url: siteConfig.social.linkedin, external: true },
+    { name: 'Twitter', url: siteConfig.social.twitter, external: true },
     { name: 'Resume', url: '/resume', external: false },
     { name: 'Privacy', url: '/privacy', external: false },
     { name: 'RSS', url: '/feed.xml', external: true },
@@ -40,7 +41,7 @@ const Footer = () => {
         <p className="footer-disclaimer">
           All views and opinions expressed are my own and do not represent those of my employer.
         </p>
-        <p>&copy; 2026 Bijaya Budhathoki. All rights reserved.</p>
+        <p>&copy; {new Date().getFullYear()} {siteConfig.name}. All rights reserved.</p>
       </div>
     </footer>
   );

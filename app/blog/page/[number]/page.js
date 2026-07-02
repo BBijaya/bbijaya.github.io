@@ -1,3 +1,4 @@
+import { Suspense } from 'react'
 import { getPaginatedPosts, getAllPosts } from '../../../../lib/posts'
 import BlogList from '../../../../components/BlogList'
 import { notFound } from 'next/navigation'
@@ -51,11 +52,13 @@ export default async function BlogPaginationPage({ params }) {
             </p>
           </div>
 
-          <BlogList
-            posts={posts}
-            currentPage={currentPage}
-            totalPages={totalPages}
-          />
+          <Suspense>
+            <BlogList
+              posts={posts}
+              currentPage={currentPage}
+              totalPages={totalPages}
+            />
+          </Suspense>
         </div>
       </section>
     </div>
