@@ -4,7 +4,7 @@ import { motion } from 'framer-motion';
 import Link from 'next/link';
 import './Hero.css';
 
-const Hero = () => {
+const Hero = ({ hasPosts }) => {
   return (
     <section className="hero section">
       <div className="hero-content">
@@ -23,8 +23,13 @@ const Hero = () => {
           <p className="hero-description">
             Building secure, resilient infrastructure. Specializing in cloud security,
             Kubernetes hardening, and site reliability engineering. Check out my{' '}
-            <Link href="/portfolio" className="inline-link">recent work</Link> or{' '}
-            <Link href="/blog" className="inline-link">read my blog</Link> to learn more.
+            <Link href="/portfolio" className="inline-link">recent work</Link>
+            {hasPosts && (
+              <>
+                {' '}or <Link href="/blog" className="inline-link">read my blog</Link>
+              </>
+            )}{' '}
+            to learn more.
           </p>
 
           <div className="hero-buttons">

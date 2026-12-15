@@ -1,7 +1,7 @@
 import Contact from '../../components/Contact'
 
 export const metadata = {
-  title: 'Contact | Bijaya Budhathoki',
+  title: 'Contact',
   description: 'Get in touch for security and infrastructure collaboration opportunities.',
 }
 

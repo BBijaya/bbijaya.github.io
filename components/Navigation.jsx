@@ -6,7 +6,7 @@ import { usePathname } from 'next/navigation';
 import { motion, AnimatePresence } from 'framer-motion';
 import './Navigation.css';
 
-const Navigation = () => {
+const Navigation = ({ hasPosts }) => {
   const [scrolled, setScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const pathname = usePathname();
@@ -57,7 +57,7 @@ const Navigation = () => {
     { path: '/', label: 'Home' },
     { path: '/about', label: 'About' },
     { path: '/portfolio', label: 'Work' },
-    { path: '/blog', label: 'Blog' },
+    ...(hasPosts ? [{ path: '/blog', label: 'Blog' }] : []),
     { path: '/resume', label: 'Resume' },
     { path: '/contact', label: 'Contact' },
   ];
