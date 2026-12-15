@@ -1,7 +1,7 @@
 import Resume from '../../components/Resume'
 
 export const metadata = {
-  title: 'Resume | Bijaya Budhathoki',
+  title: 'Resume',
   description: 'Professional resume - Security Engineer & SRE with expertise in Kubernetes, cloud security, and DevSecOps.',
 }
 

@@ -16,8 +16,7 @@
 
 .contact-intro {
   max-width: 700px;
-  margin: 0 auto var(--space-xl);
-  text-align: center;
+  margin: var(--space-md) 0 var(--space-xl);
 }
 
 .contact-intro p {
@@ -31,13 +30,9 @@
   grid-template-columns: repeat(3, 1fr);
   gap: var(--space-lg);
   margin-bottom: var(--space-2xl);
-  max-width: 900px;
-  margin-left: auto;
-  margin-right: auto;
 }
 
 .contact-detail-item {
-  text-align: center;
   padding: var(--space-md);
   background: var(--bg-secondary);
   border: 1px solid var(--border-color);
@@ -84,7 +79,6 @@
 
 .social-links {
   display: flex;
-  justify-content: center;
   align-items: center;
   gap: var(--space-lg);
   flex-wrap: wrap;
@@ -124,7 +118,6 @@
   }
 
   .social-links {
-    flex-direction: column;
     gap: var(--space-md);
   }
 

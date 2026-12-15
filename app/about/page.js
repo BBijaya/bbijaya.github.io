@@ -1,7 +1,7 @@
 import About from '../../components/About'
 
 export const metadata = {
-  title: 'About | Bijaya Budhathoki',
+  title: 'About',
   description: 'Security-focused engineer with expertise in building and securing cloud-native infrastructure across AWS, GCP, and Azure.',
 }
 

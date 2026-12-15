@@ -1,7 +1,7 @@
 import Portfolio from '../../components/Portfolio'
 
 export const metadata = {
-  title: 'Work | Bijaya Budhathoki',
+  title: 'Work',
   description: 'Security and infrastructure projects focused on automation, hardening, and resilience.',
 }
 

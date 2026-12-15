@@ -4,6 +4,7 @@ import './globals.css'
 import ClientLayout from '../components/ClientLayout'
 import JsonLd from '../components/JsonLd'
 import { siteConfig } from '../lib/siteConfig'
+import { getPublishedPosts } from '../lib/posts'
 
 const inter = Inter({
   subsets: ['latin'],
@@ -65,6 +66,9 @@ export const viewport = {
 }
 
 export default function RootLayout({ children }) {
+  // Blog links stay hidden until there is at least one published post
+  const hasPosts = getPublishedPosts().length > 0
+
   return (
     <html lang="en" className={`${inter.variable} ${jetbrainsMono.variable}`}>
       <head>
@@ -77,7 +81,7 @@ export default function RootLayout({ children }) {
         />
       </head>
       <body suppressHydrationWarning>
-        <ClientLayout>{children}</ClientLayout>
+        <ClientLayout hasPosts={hasPosts}>{children}</ClientLayout>
       </body>
     </html>
   )
